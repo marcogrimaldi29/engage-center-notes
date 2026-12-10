@@ -69,7 +69,7 @@ engage-center-notes/
 | 🌐 Engage Center Portal | [engagecenter.microsoft.com](https://engagecenter.microsoft.com/) |
 | 🏛️ Services Hub (legacy) | [serviceshub.microsoft.com](https://serviceshub.microsoft.com) |
 | 📘 Microsoft Unified | [microsoft.com/microsoft-unified](https://www.microsoft.com/en-us/microsoft-unified) |
-| 🎓 Engage Center documentation | [learn.microsoft.com/services-hub/microsoft-engage-center](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/) |
+| 🎓 Engage Center documentation | [learn.microsoft.com/services-hub](https://learn.microsoft.com/en-us/services-hub/) |
 | 📞 Microsoft Support | [support.microsoft.com](https://support.microsoft.com) |
 
 ---

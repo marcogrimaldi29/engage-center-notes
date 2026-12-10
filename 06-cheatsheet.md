@@ -33,7 +33,7 @@ mermaid: false
 | **M365 Admin Center** | [admin.microsoft.com](https://admin.microsoft.com) |
 | **Microsoft Support** | [support.microsoft.com](https://support.microsoft.com) |
 | **Microsoft Unified info** | [microsoft.com/microsoft-unified](https://www.microsoft.com/en-us/microsoft-unified) |
-| **Engage Center docs** | [learn.microsoft.com/services-hub/microsoft-engage-center](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/) |
+| **Engage Center docs** | [learn.microsoft.com/services-hub](https://learn.microsoft.com/en-us/services-hub/) |
 | **Microsoft Secure Score** | [security.microsoft.com/securescore](https://security.microsoft.com/securescore) |
 | **Defender for Cloud** | [portal.azure.com](https://portal.azure.com) → Microsoft Defender for Cloud |
 | **Azure Status** | [azure.status.microsoft](https://azure.status.microsoft/en-us/status) |
@@ -150,7 +150,7 @@ Issue unresolved / response inadequate
 
 ## 📊 On-Demand Assessments — Common Picks for CSAs
 
-Selected from the [official On-Demand Assessment catalogue](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/health/). All run through the Engage Center Connector and Azure Log Analytics (initial setup ≈ 2 hours) and return prioritised recommendations across six focus areas.
+Selected from the [official On-Demand Assessment catalogue](https://learn.microsoft.com/en-us/services-hub/health/). All run through the Engage Center Connector and Azure Log Analytics (initial setup ≈ 2 hours) and return prioritised recommendations across six focus areas.
 
 | Assessment | What It Covers |
 |-----------|---------------|

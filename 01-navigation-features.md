@@ -25,7 +25,7 @@ mermaid: false
 
 Engage Center uses a **left navigation + main content** layout. What you see in the left nav depends on your **workspace type**, the **services** associated with that workspace's agreements, the **features** turned on in Settings, and your **roles**.
 
-> 💡 Microsoft groups Engage Center features into four areas: **Management & settings** (User and group management, Manage workspaces, Manage agreements, External resources), **Support & activity** (Customer activity, Support insights, Case creation, Shared files), **Health & readiness** (Digital MIRP, Azure health, On-demand assessments), and **Learning & updates** (Learning, Newsletter). See [Engage Center features](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/get-started/features).
+> 💡 Microsoft groups Engage Center features into four areas: **Management & settings** (User and group management, Manage workspaces, Manage agreements, External resources), **Support & activity** (Customer activity, Support insights, Case creation, Shared files), **Health & readiness** (Digital MIRP, Azure health, On-demand assessments), and **Learning & updates** (Learning, Newsletter). See [Engage Center features](https://learn.microsoft.com/en-us/services-hub/overview/features).
 
 ---
 
@@ -64,7 +64,7 @@ Everything in Engage Center happens inside a **workspace**. Microsoft recommends
 
 **Manage Agreements** shows the agreements, packages, and services associated with the current workspace, and lets you add eligible agreements, enable or remove service associations, rename the workspace, or create a Rollup workspace.
 
-> 💡 See [Engage Center workspaces](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/get-started/workspaces) and [Manage Workspaces](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/roles/manage-workspaces).
+> 💡 See [Engage Center workspaces](https://learn.microsoft.com/en-us/services-hub/administration/workspaces) and [Manage Workspaces](https://learn.microsoft.com/en-us/services-hub/settings/manage-workspaces).
 
 ---
 
@@ -111,7 +111,7 @@ The guidance is product-specific:
 - **Azure Incident Readiness** — preparation steps and response actions for Azure workloads
 - **Microsoft 365, Dynamics 365 & Power Platform Incident Readiness** — equivalent guidance for those product families
 
-> 💡 Incident Readiness complements MIRP: MIRP maintains your workload inventory and contacts; Incident Readiness provides the product-specific guidance on what to do when an incident occurs. See [Incident Readiness](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/health/incident-readiness/incident-readiness).
+> 💡 Incident Readiness complements MIRP: MIRP maintains your workload inventory and contacts; Incident Readiness provides the product-specific guidance on what to do when an incident occurs. See [Incident Readiness](https://learn.microsoft.com/en-us/services-hub/incident-response/incident-readiness).
 
 ---
 
@@ -167,7 +167,7 @@ The **Shared Files** section provides a centralised location to securely access 
 > - **Learning → Scheduled Services**: instructor-led learning sessions and workshops you can browse in the Learning section and request enrolment for via your CSAM (see below)
 > - **Consulting / advisory proactive services**: advisory sessions, custom engagements, and similar contract-based services are coordinated through your **CSAM**, not via a self-service catalogue
 
-**On-Demand Assessments** use the Engage Center Connector and Azure Log Analytics. Initial setup requires an Azure subscription and Log Analytics workspace (~2 hours to configure), plus a collector machine (Azure VM or Azure Arc-enabled server with the Azure Monitor Agent). Collector VMs configured before **September 2024** should be replaced or reimaged. For CSA-led deliveries, the customer grants Microsoft personnel **Log Analytics Reader** access. See [Get started with On-Demand Assessments](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/health/get-started-with-on-demand-assessments).
+**On-Demand Assessments** use the Engage Center Connector and Azure Log Analytics. Initial setup requires an Azure subscription and Log Analytics workspace (~2 hours to configure), plus a collector machine (Azure VM or Azure Arc-enabled server with the Azure Monitor Agent). Collector VMs configured before **September 2024** should be replaced or reimaged. For CSA-led deliveries, the customer grants Microsoft personnel **Log Analytics Reader** access. See [Get started with On-Demand Assessments](https://learn.microsoft.com/en-us/services-hub/health/get-started-with-on-demand-assessments).
 
 > 💡 The **Assessment User** role grants access to the **Offline Assessment** tab for customers who purchased an Offline package, and only appears after the CSAM turns on the Assessments feature for the workspace.
 
@@ -232,7 +232,7 @@ User and role management is handled through **User Management**.
 
 **Reactive Services** (optional) restricts which reactive support services specific users or groups can use to open cases or create Access IDs. It only appears after an administrator turns on **Settings → Features → Support (Granular Reactive Services)**, which is off by default. Saving a selection replaces the previous one, and Microsoft recommends leaving it off unless your agreement has multiple reactive services that must be split between teams.
 
-> 💡 See [Engage Center roles and permissions](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/roles/) for the full role list and [Reactive Services](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/user-management/services).
+> 💡 See [Engage Center roles and permissions](https://learn.microsoft.com/en-us/services-hub/administration/) for the full role list and [Reactive Services](https://learn.microsoft.com/en-us/services-hub/user-management/services).
 
 ---
 
@@ -245,7 +245,7 @@ User and role management is handled through **User Management**.
 | **My Profile** | Set and verify the **preferred email** used for newsletters (delivery is paused until verified); subscribe to Engage Center updates |
 | **Newsletter** | Browse newsletters and Microsoft security briefings, filter by language or topic, and subscribe |
 
-> 💡 See [Features](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/settings/features-page) and [Manage and subscribe to newsletters](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/resources/newsletter-subscription-management).
+> 💡 See [Features](https://learn.microsoft.com/en-us/services-hub/settings/features-page) and [Manage and subscribe to newsletters](https://learn.microsoft.com/en-us/services-hub/resources/newsletter-subscription-management).
 
 ---
 
@@ -263,4 +263,4 @@ User and role management is handled through **User Management**.
 
 ## During the Transition
 
-Some features may still live in Services Hub until your workspace completes its rollout. See [05 — Services Hub vs Engage Center](/engage-center-notes/05-services-hub-comparison/) and Microsoft's [What to expect as Engage Center rolls out](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/get-started/what-to-expect).
+Some features may still live in Services Hub until your workspace completes its rollout. See [05 — Services Hub vs Engage Center](/engage-center-notes/05-services-hub-comparison/) and Microsoft's [Engage Center overview](https://learn.microsoft.com/en-us/services-hub/overview/).

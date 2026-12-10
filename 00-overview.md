@@ -146,7 +146,7 @@ The platform is designed to support **all four phases** of the support lifecycle
 | **User provisioning** | Customers manage their own users: workspace **Administrators** and **User Access Administrators** invite users and assign roles. CSAMs can only add administrators (in a Rollup workspace or via Manage Workspaces) — they can't add general users |
 | **Tenant sign-in** | **External Resources → Login Access** must allow the user's tenant |
 | **Conditional Access** | Engage Center can be targeted by Microsoft Entra Conditional Access policies — check yours allow access |
-| **Network** | You may need to allow-list the Engage Center URLs — see the [connectivity guide](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/support/engage-center-connectivity) |
+| **Network** | You may need to allow-list the Engage Center URLs — see the [connectivity guide](https://learn.microsoft.com/en-us/services-hub/administration/engage-center-connectivity) |
 
 > 💡 If you cannot access `engagecenter.microsoft.com`, ask your workspace Administrator or Customer Support Manager to invite you. Invited users show as **Pending** until their first sign-in.
 

@@ -233,11 +233,10 @@ flowchart TD
 
 | Resource | Link |
 |----------|------|
-| Get ready for Engage Center | [Migration guide](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/get-started/migration) |
-| What to expect during rollout | [Rollout phases](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/get-started/what-to-expect) |
-| Engage Center features overview | [Features](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/get-started/features) |
-| Workspaces | [Engage Center workspaces](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/get-started/workspaces) |
-| Connectivity / allowlist guide | [Engage Center connectivity](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/support/engage-center-connectivity) |
+| Engage Center overview | [Engage Center overview](https://learn.microsoft.com/en-us/services-hub/overview/) |
+| Engage Center features overview | [Features](https://learn.microsoft.com/en-us/services-hub/overview/features) |
+| Workspaces | [Engage Center workspaces](https://learn.microsoft.com/en-us/services-hub/administration/workspaces) |
+| Connectivity / allowlist guide | [Engage Center connectivity](https://learn.microsoft.com/en-us/services-hub/administration/engage-center-connectivity) |
 
 ---
 
