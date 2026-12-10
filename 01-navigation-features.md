@@ -264,7 +264,3 @@ User and role management is handled through **User Management**.
 ## During the Transition
 
 Some features may still live in Services Hub until your workspace completes its rollout. See [05 — Services Hub vs Engage Center](/engage-center-notes/05-services-hub-comparison/) and Microsoft's [Engage Center overview](https://learn.microsoft.com/en-us/services-hub/overview/).
-
----
-
-[← 00 — Platform Overview](/engage-center-notes/00-overview/) | [02 — Support Requests →](/engage-center-notes/02-support-requests/)

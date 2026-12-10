@@ -63,6 +63,8 @@ The Support Requests list tracks each case's **State** — for example **Active*
 
 ### Step-by-Step (Support AI Assistant)
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 %%{init: {"theme":"dark"}}%%
 flowchart TD
@@ -78,6 +80,9 @@ flowchart TD
 
     S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7 --> S8 --> S9
 ```
+
+<figcaption>Creating a case with the Support AI Assistant, in nine steps: open Help + Support, select the product, select the problem type, review the AI guidance and answer the scoping questions, create the request, attach files, choose the support plan, severity and contact method, add contact details, and submit to get a case number.</figcaption>
+</figure>
 
 > 💡 After you pick a product, the assistant asks three **scoping questions**, and your answers are shared with the engineering team:
 > - What problem are you encountering, including any error message or code?
@@ -121,6 +126,8 @@ If resolution is unsatisfactory or urgency has increased:
 
 ### Escalation Paths
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 %%{init: {"theme":"dark"}}%%
 flowchart TD
@@ -132,6 +139,9 @@ flowchart TD
 
     CASE --> RAISE --> NOTE --> CSAM --> EXEC
 ```
+
+<figcaption>Escalating a case: re-assess the business impact and severity, document the impact in the case communications, contact your CSAM directly, and let the CSAM coordinate any further escalation with Microsoft.</figcaption>
+</figure>
 
 | Escalation Option | When to Use |
 |------------------|-------------|
@@ -178,7 +188,3 @@ Routing is driven by the **product and problem type** you select in the Support 
 - 📄 [03 — Unified & Premier Contracts](/engage-center-notes/03-unified-premier-contracts/) — Microsoft Unified offering and entitlement context
 - 🔄 [05 — Services Hub vs Engage Center](/engage-center-notes/05-services-hub-comparison/) — case creation differences
 - ⚡ [06 — Cheatsheet](/engage-center-notes/06-cheatsheet/) — quick severity/SLA reference
-
----
-
-[← 01 — Navigation & Features](/engage-center-notes/01-navigation-features/) | [03 — Unified & Premier Contracts →](/engage-center-notes/03-unified-premier-contracts/)
