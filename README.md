@@ -88,9 +88,15 @@ This site uses **[Umami](https://umami.is/)** for privacy-friendly, cookieless a
 
 ---
 
+## ♿ Accessibility
+
+I want everyone to be able to read and get around these notes, whatever device or assistive technology they use. The [accessibility statement](.github/ACCESSIBILITY.md) covers what the site does today, how it was last checked and how to report a barrier.
+
+---
+
 ## 🐞 Spotted a Mistake?
 
-Engage Center is still evolving, so if something here is wrong or out of date, please [report an issue](https://github.com/marcogrimaldi29/engage-center-notes/issues).
+Engage Center is still evolving, so if something here is wrong or out of date, please [report an issue](https://github.com/marcogrimaldi29/engage-center-notes/issues). The [contributing guide](.github/CONTRIBUTING.md) explains what makes a report easy to fix.
 
 ---
 

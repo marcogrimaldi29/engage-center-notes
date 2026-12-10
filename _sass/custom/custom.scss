@@ -47,8 +47,25 @@ body .main-content table th                { background-color: #0d2136; color: #
 // ── Section 6: Search box focus ring ──────────────────────────────────
 body .search-input:focus                   { border-color: #0078d4; box-shadow: 0 0 0 3px rgba(0, 120, 212, 0.15); }
 
+// 1.4.3: the theme draws result page names and section titles in its link
+// blue, 3.7:1 on the #302d36 results box, and parent page names at half
+// opacity, 1.9:1. The #00b4d8 text shade is 5.5:1 there and 6.6:1 on the
+// #201f23 selected result; full-opacity light grey is 7.9:1 and 9.6:1.
+body .search-result-doc.search-result-doc-parent { opacity: 1; color: #c9c5cc; }
+body .search-result-doc .search-result-icon      { color: #00b4d8; }
+body .search-result,
+body .search-result-section,
+body .search-result-highlight                    { color: #00b4d8; }
+
 // ── Section 7: Aux / external nav links ───────────────────────────────
 body .aux-nav-list-item a                  { color: #00b4d8; }
+
+// 1.4.3: the skip link and the sidebar's theme credit use the theme's link
+// blue, 4.1:1 on the #27262b page. The #00b4d8 text shade is 6.1:1 there
+// and 7.1:1 on the #0d1b2a sidebar. The brand blues (#0078d4, #005a9e)
+// stay for borders and bars.
+body .skip-to-main,
+body .side-bar .site-footer a              { color: #00b4d8; }
 
 // ── Section 8: Footer support callouts ────────────────────────────────
 // Rendered by _includes/footer_custom.html. The footer sits inside
@@ -96,6 +113,178 @@ body .support-actions a.support-star:hover { border-color: #00b4d8; color: #e2e8
 body .support-actions a.support-linkedin       { background: #0a66c2; border-color: #0a66c2; color: #ffffff; }
 body .support-actions a.support-linkedin:hover { background: #1275d1; border-color: #1275d1; color: #ffffff; }
 
+// ── Section 9: Back to top ────────────────────────────────────────────
+// Rendered by _includes/back_to_top.html after the footer banners, as a
+// full-width button in the same style as "Star the repo on GitHub". On
+// #0d2136 the #e2e8f0 text is 13.2:1.
+body .main-content a.back-to-top {
+  display:         flex;
+  justify-content: center;
+  align-items:     center;
+  min-height:      2.25rem;
+  margin:          0 0 1rem;
+  padding:         0.375rem 0.875rem;
+  background:      #0d2136;
+  border:          1px solid #1c3a55;
+  border-radius:   0.4rem;
+  color:           #e2e8f0;
+  font-size:       0.875rem;
+  font-weight:     600;
+  text-decoration: none;
+  transition:      border-color 0.15s, transform 0.15s;
+}
+
+body .main-content a.back-to-top:hover {
+  border-color:    #00b4d8;
+  color:           #e2e8f0;
+  text-decoration: none;
+  transform:       translateY(-1px);
+}
+
+// ── Section 10: Previous / next page ──────────────────────────────────
+// Rendered by _includes/page_nav.html at the top of the footer: two buttons
+// in the Back to top style, side by side, stacking on narrow screens. On
+// #0d2136 the #00b4d8 label is 6.6:1 and the #e2e8f0 title is 13.2:1.
+body .main-content .page-nav {
+  display:   flex;
+  flex-wrap: wrap;
+  gap:       0.75rem;
+  margin:    0 0 0.75rem;
+}
+
+body .main-content a.page-nav-link {
+  display:         flex;
+  flex:            1 1 14rem;
+  flex-direction:  column;
+  justify-content: center;
+  gap:             0.125rem;
+  min-height:      3.25rem;
+  padding:         0.5rem 0.875rem;
+  background:      #0d2136;
+  border:          1px solid #1c3a55;
+  border-radius:   0.4rem;
+  color:           #e2e8f0;
+  text-decoration: none;
+  transition:      border-color 0.15s, transform 0.15s;
+}
+
+body .main-content a.page-nav-link:hover {
+  border-color:    #00b4d8;
+  color:           #e2e8f0;
+  text-decoration: none;
+  transform:       translateY(-1px);
+}
+
+body .main-content a.page-nav-next {
+  align-items: flex-end;
+  text-align:  right;
+}
+
+// On its own (the home page has no previous page), Next keeps to the right
+// half instead of stretching across.
+body .main-content a.page-nav-next:only-child {
+  flex:        0 1 calc(50% - 0.375rem);
+  min-width:   min(100%, 14rem);
+  margin-left: auto;
+}
+
+body .main-content .page-nav-label {
+  color:          #00b4d8;
+  font-size:      0.8125rem;
+  font-weight:    600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+body .main-content .page-nav-title {
+  font-size:   0.9375rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+// 2.4.7 / 1.4.11: the footer buttons get a solid outline in the link
+// colour when focused, 6.1:1 on the #27262b page.
+body .main-content a.back-to-top:focus-visible,
+body .main-content a.page-nav-link:focus-visible {
+  outline:        2px solid #00b4d8;
+  outline-offset: 2px;
+}
+
+// ── Section 11: Footer credit line ────────────────────────────────────
+// The theme's text-grey-dk-100 (#5c5962) is 2.2:1 on the #27262b page, so
+// footer_custom.html uses this class instead: #a3a0a8 is 5.8:1.
+body .site-credit { color: #a3a0a8; }
+
+// 2.4.3: below 50rem the theme draws the sidebar credit at the bottom of the
+// page while it stays fourth in the Tab order, so it's hidden there. The
+// full credit is still in the page footer.
+@media (max-width: 49.99rem) {
+  .side-bar .site-footer {
+    display: none;
+  }
+}
+
+// ── Section 12: Primary button ────────────────────────────────────────
+// The theme's .btn-primary is blue, and Section 4 turns its text #00b4d8:
+// 3.3:1 (1.4.3). White on darker stops of the brand blue is 5.8:1 at the
+// top and 7.1:1 at the bottom, and 7.1:1 to 9.9:1 on hover.
+body .main-content a.btn-primary {
+  color:            #ffffff;
+  background-color: #005a9e;
+  background-image: linear-gradient(#0067b8, #005a9e);
+  text-decoration:  none;
+}
+
+body .main-content a.btn-primary:hover,
+body .main-content a.btn-primary:active {
+  color:            #ffffff;
+  background-color: #004578;
+  background-image: linear-gradient(#005a9e, #004578);
+  text-decoration:  none;
+}
+
+body .main-content a.btn:focus-visible {
+  outline:        2px solid #00b4d8;
+  outline-offset: 2px;
+}
+
+// ── Section 13: Diagrams ──────────────────────────────────────────────
+// Mermaid's dark theme puts edge labels in #cccccc on #585858, 4.4:1
+// (1.4.3). #e6e1e8 on #2f2f33 is 10.4:1. Mermaid scopes its own rules to
+// the diagram's id, so these need !important.
+.main-content .language-mermaid svg .edgeLabel,
+.main-content .language-mermaid svg .edgeLabel p,
+.main-content .language-mermaid svg .edgeLabel span {
+  color:            #e6e1e8 !important;
+  background-color: #2f2f33 !important;
+}
+
+.main-content .language-mermaid svg .edgeLabel rect {
+  fill:    #2f2f33 !important;
+  opacity: 1 !important;
+}
+
+// Each diagram sits in a figure with a caption (see the pages). The script
+// in head_custom.html keeps label text from shrinking below about 12px, so
+// a wide diagram scrolls sideways inside its pre instead. #c9c5cc is 8.8:1.
+.main-content figure.diagram {
+  margin: 1.5rem 0;
+}
+
+.main-content figure.diagram pre {
+  margin:     0;
+  padding:    0.5rem 0;
+  overflow-x: auto;
+}
+
+.main-content figure.diagram figcaption {
+  margin-top:  0.5rem;
+  color:       #c9c5cc;
+  font-size:   0.875rem;
+  line-height: 1.5;
+  text-align:  center;
+}
+
 
 // ══════════════════════════════════════════════════════════════════════
 // STRUCTURAL RULES — identical across all repos
@@ -114,3 +303,18 @@ body .support-actions a.support-linkedin:hover { background: #1275d1; border-col
 table          { font-size: 0.875rem; }
 th             { white-space: nowrap; }
 pre.highlight  { border-radius: 0.4rem; }
+
+// ── Scrollable regions: focus ring ────────────────────────────────────
+// The script in head_custom.html makes anything that scrolls sideways
+// focusable, so it needs a visible focus indicator too: #00b4d8 is 6.1:1
+// on the #27262b page and 6.6:1 on the #0d2136 table header. Tables sit
+// inside .table-wrapper, which would clip an outline drawn outside them,
+// so theirs is drawn just inside the edge.
+[data-a11y-scroll]:focus-visible {
+  outline:        2px solid #00b4d8;
+  outline-offset: 2px;
+}
+
+table[data-a11y-scroll]:focus-visible {
+  outline-offset: -2px;
+}

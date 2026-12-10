@@ -31,6 +31,8 @@ The two portals **run in parallel** during the transition period. The outcome is
 
 ## Migration Timeline
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 %%{init: {"theme":"dark"}}%%
 flowchart LR
@@ -39,6 +41,9 @@ flowchart LR
     C["🌐 Engage Center only\nServices Hub no longer accessed"]
     A --> B --> C
 ```
+
+<figcaption>The migration in three stages: Services Hub today, then both portals in parallel while features move per customer in a defined order, and finally Engage Center only.</figcaption>
+</figure>
 
 > ⚠️ Microsoft has not published a Services Hub retirement date (as of November 2026). The docs state there is "a defined point where all customers move fully to Engage Center" — but no date is given. Confirm the current status with your CSAM.
 
@@ -164,6 +169,8 @@ Based on the official rollout order, features later in the phase sequence may st
 
 ## Decision: Which Portal to Use?
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 %%{init: {"theme":"dark"}}%%
 flowchart TD
@@ -174,6 +181,9 @@ flowchart TD
     START -->|"View learning content"| EC3["✅ Use Engage Center"]
     START -->|"View analytics"| EC4["✅ Use Engage Center\n(Support Insights)"]
 ```
+
+<figcaption>Which portal to use: Engage Center for cases, learning and analytics, your CSAM for proactive services, and Services Hub only for a feature not yet moved for your workspace.</figcaption>
+</figure>
 
 **Default recommendation for CSAs:** Always start in **Engage Center**. Fall back to **Services Hub** only when the specific feature is confirmed not yet transitioned for that customer.
 
@@ -236,7 +246,3 @@ flowchart TD
 - 🌐 [00 — Platform Overview](/engage-center-notes/00-overview/) — Engage Center context
 - 🧭 [01 — Navigation & Features](/engage-center-notes/01-navigation-features/) — Engage Center UI walkthrough
 - ⚡ [06 — Cheatsheet](/engage-center-notes/06-cheatsheet/) — quick URL and feature reference
-
----
-
-[← 04 — Digital MIRP](/engage-center-notes/04-digital-mirp/) | [06 — Quick Reference Cheatsheet →](/engage-center-notes/06-cheatsheet/)

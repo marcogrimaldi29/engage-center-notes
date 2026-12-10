@@ -56,6 +56,8 @@ Engage Center is part of Microsoft's broader initiative to modernise customer to
 
 Understanding who uses Engage Center helps you navigate the platform effectively.
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 %%{init: {"theme":"dark"}}%%
 flowchart TD
@@ -76,6 +78,9 @@ flowchart TD
     CSAM --- TAM
 ```
 
+<figcaption>Who works with whom: on the customer side, the IT admin works with the CSAM, engineers and architects with the DSE, and programme managers with the CSA. The TAM is the legacy title for the CSAM role.</figcaption>
+</figure>
+
 | Persona | Role | Primary Engage Center Activity |
 |---------|------|-------------------------------|
 | **IT Admin** | Contract & licence management | Customer Activity (contract details), User Management |
@@ -87,6 +92,8 @@ flowchart TD
 ---
 
 ## Platform Positioning
+
+<figure class="diagram" markdown="1">
 
 ```mermaid
 %%{init: {"theme":"dark"}}%%
@@ -101,11 +108,16 @@ flowchart LR
     M365 -.->|"case visibility via\nExternal Resources"| EC
 ```
 
+<figcaption>Engage Center is the primary customer portal, with Services Hub still running in parallel. Cases opened in the Azure portal and the Microsoft 365 admin center show up in Engage Center through External Resources.</figcaption>
+</figure>
+
 Engage Center sits at the intersection of **reactive support** (cases) and **proactive success** (services, learning), acting as the primary lens through which customers consume their Unified Support investment.
 
 ---
 
 ## How Engage Center Fits the Support Lifecycle
+
+<figure class="diagram" markdown="1">
 
 ```mermaid
 %%{init: {"theme":"dark"}}%%
@@ -117,6 +129,9 @@ flowchart TD
 
     PLAN --> PRE --> DURING --> POST --> PLAN
 ```
+
+<figcaption>The support lifecycle as a loop: success planning with the CSAM, proactive services before an incident, a support case and DSE during it, and Support Insights afterwards, feeding back into planning.</figcaption>
+</figure>
 
 The platform is designed to support **all four phases** of the support lifecycle, not just reactive case management.
 
@@ -162,7 +177,3 @@ The platform is designed to support **all four phases** of the support lifecycle
 - 🧭 [01 — Navigation & Features](/engage-center-notes/01-navigation-features/) — UI walkthrough, how to find everything
 - 📄 [03 — Unified & Premier Contracts](/engage-center-notes/03-unified-premier-contracts/) — understand your entitlements
 - 🔄 [05 — Services Hub vs Engage Center](/engage-center-notes/05-services-hub-comparison/) — what moved, what hasn't
-
----
-
-[← Back to Home](/engage-center-notes/) | [01 — Navigation & Features →](/engage-center-notes/01-navigation-features/)

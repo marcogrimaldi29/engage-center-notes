@@ -54,6 +54,8 @@ MIRP is now fully digital within Engage Center — replacing static PowerPoint d
 
 MIRP is organised into four sections, accessible from the **Major Incident Response Plan** menu in Engage Center:
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 %%{init: {"theme":"dark"}}%%
 flowchart TD
@@ -68,6 +70,9 @@ flowchart TD
     MIRP --> RG
     MIRP --> AH
 ```
+
+<figcaption>The four sections of the Major Incident Response Plan in Engage Center: Cloud Solutions (workload inventory, key contacts and attestation), Your Account Team, Response Guidelines for before, during and after an incident, and Azure Health.</figcaption>
+</figure>
 
 ---
 
@@ -215,7 +220,3 @@ The **Azure Health** section is available to Azure customers and provides two su
 - 📄 [03 — Unified & Premier Contracts](/engage-center-notes/03-unified-premier-contracts/) — confirm your contract includes MIRP access
 - 🎫 [02 — Support Requests](/engage-center-notes/02-support-requests/) — for active incidents, open a Severity A case
 - ⚡ [06 — Cheatsheet](/engage-center-notes/06-cheatsheet/) — MIRP quick reference
-
----
-
-[← 03 — Unified & Premier Contracts](/engage-center-notes/03-unified-premier-contracts/) | [05 — Services Hub vs Engage Center →](/engage-center-notes/05-services-hub-comparison/)
