@@ -25,6 +25,8 @@ mermaid: true
 
 Microsoft offers two broad support contract families to enterprise customers:
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 %%{init: {"theme":"dark"}}%%
 flowchart TD
@@ -41,6 +43,9 @@ flowchart TD
     PR -.->|"migration path"| MU
     DS -.-> MU
 ```
+
+<figcaption>Microsoft's support contract families: Microsoft Unified is the current contract, Premier Support is legacy with a migration path to Unified, and Developer, Basic and Professional Direct are self-service plans.</figcaption>
+</figure>
 
 > ⚠️ **Premier Support is no longer sold** as a new contract. Existing Premier customers are being migrated to Unified Support. Some organisations retain legacy Premier terms until renewal.
 
@@ -93,6 +98,8 @@ Premier Support was Microsoft's previous flagship enterprise support contract. K
 
 Proactive services are non-break-fix services whose volume and scope are defined in your agreement.
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 %%{init: {"theme":"dark"}}%%
 flowchart LR
@@ -107,6 +114,9 @@ flowchart LR
     CONTRACT --> WORK
     CONTRACT --> CUSTOM
 ```
+
+<figcaption>An agreement defines the proactive services available: On-Demand Assessments, advisory sessions, workshops and briefings, and custom engagements.</figcaption>
+</figure>
 
 > 💡 **Digital MIRP** is a self-service portal tool built into Engage Center — it is not a proactive service drawn from your agreement. See [04 — Digital MIRP](/engage-center-notes/04-digital-mirp/) for details.
 
@@ -177,7 +187,3 @@ flowchart LR
 - 🎫 [02 — Support Requests](/engage-center-notes/02-support-requests/) — SLA reference by severity
 - 🛡️ [04 — Digital MIRP](/engage-center-notes/04-digital-mirp/) — portal tool for IR readiness
 - ⚡ [06 — Cheatsheet](/engage-center-notes/06-cheatsheet/) — quick reference for URLs, SLAs, and CSA tips
-
----
-
-[← 02 — Support Requests](/engage-center-notes/02-support-requests/) | [04 — Digital MIRP →](/engage-center-notes/04-digital-mirp/)

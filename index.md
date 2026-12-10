@@ -37,6 +37,8 @@ Engage Center is rolling out progressively across Microsoft's customer base and 
 
 ## 🗺️ Platform Architecture
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 %%{init: {"theme":"dark","themeVariables":{"primaryTextColor":"#ffffff","secondaryTextColor":"#e8eaed","nodeBorder":"#0078d4","mainBkg":"#0d2136"}}}%%
 flowchart TD
@@ -52,6 +54,9 @@ flowchart TD
     style EC fill:#0078d4,color:#fff,stroke:#005a9e
     style SH fill:#444,color:#ccc,stroke:#666
 ```
+
+<figcaption>Engage Center at the centre of its main areas: Support Requests, Customer Activity, On-Demand Assessments, User Management and Workspaces, MIRP and incident readiness, Learning and Resources, and Support Insights, with Services Hub still running in parallel as the legacy portal.</figcaption>
+</figure>
 
 ---
 
@@ -107,6 +112,8 @@ flowchart TD
 
 ## 🧭 Navigation Flow
 
+<figure class="diagram" markdown="1">
+
 ```mermaid
 %%{init: {"theme":"dark"}}%%
 flowchart LR
@@ -120,6 +127,9 @@ flowchart LR
 
     OV --> NF --> SR --> CT --> DM --> SH --> CS
 ```
+
+<figcaption>The suggested reading order: Overview, Navigation and Features, Support Requests, Contracts, Digital MIRP, Services Hub vs Engage Center, then the Cheatsheet.</figcaption>
+</figure>
 
 ---
 
