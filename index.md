@@ -19,7 +19,7 @@ mermaid: true
 ---
 
 > Maintained by **[Marco Grimaldi](https://www.linkedin.com/in/marco-grimaldi29/)** — Cloud Solution Architect.
-> Based on the **[official Microsoft Engage Center documentation](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/)**.
+> Based on the **[official Microsoft Engage Center documentation](https://learn.microsoft.com/en-us/services-hub/)**.
 > Find more notes and content at **[🏠 marcogrimaldi29.com](https://marcogrimaldi29.com)**.
 > *Not affiliated with or endorsed by Microsoft. Always verify against the latest documentation.*
 
@@ -130,7 +130,7 @@ flowchart LR
 | 🌐 Engage Center Portal | [engagecenter.microsoft.com](https://engagecenter.microsoft.com/) |
 | 🏛️ Services Hub (legacy) | [serviceshub.microsoft.com](https://serviceshub.microsoft.com) |
 | 📘 Microsoft Unified | [Microsoft Unified](https://www.microsoft.com/en-us/microsoft-unified) |
-| 🎓 Engage Center documentation | [Microsoft Learn — Engage Center](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/) |
+| 🎓 Engage Center documentation | [Microsoft Learn — Engage Center](https://learn.microsoft.com/en-us/services-hub/) |
 | 📞 Microsoft Support | [support.microsoft.com](https://support.microsoft.com) |
 
 ---

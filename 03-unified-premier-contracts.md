@@ -135,7 +135,7 @@ flowchart LR
 | Restrict which reactive support services a user or group can use | **User Management → Reactive Services** |
 | Request contract amendment | Contact your CSAM directly |
 
-> ⚠️ Navigation paths in Engage Center continue to evolve during the rollout. If a path has moved, refer to the [Engage Center documentation](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/) or ask your CSAM.
+> ⚠️ Navigation paths in Engage Center continue to evolve during the rollout. If a path has moved, refer to the [Engage Center documentation](https://learn.microsoft.com/en-us/services-hub/) or ask your CSAM.
 
 ---
 
@@ -166,9 +166,9 @@ flowchart LR
 |----------|------|
 | Microsoft Unified overview | [microsoft.com/microsoft-unified](https://www.microsoft.com/en-us/microsoft-unified) |
 | Unified Enterprise plan details (severities, add-ons) | [Plan details](https://www.microsoft.com/en-us/microsoft-unified/plan-details) |
-| Customer Activity (agreement usage) | [Customer Activity in Engage Center](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/resources/customer-activity) |
-| Engage Center roles | [Roles and permissions](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/roles/) |
-| Engage Center overview | [Engage Center overview](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/get-started/) |
+| Customer Activity (agreement usage) | [Customer Activity in Engage Center](https://learn.microsoft.com/en-us/services-hub/resources/customer-activity) |
+| Engage Center roles | [Roles and permissions](https://learn.microsoft.com/en-us/services-hub/administration/) |
+| Engage Center overview | [Engage Center overview](https://learn.microsoft.com/en-us/services-hub/overview/) |
 
 ---
 

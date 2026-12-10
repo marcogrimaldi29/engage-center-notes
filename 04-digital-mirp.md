@@ -201,11 +201,11 @@ The **Azure Health** section is available to Azure customers and provides two su
 
 | Resource | Link |
 |----------|------|
-| Official MIRP documentation | [MIRP in Microsoft Engage Center](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/customer-health/mirp) |
-| Engage Center Roles | [Roles & Access](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/roles/) |
+| Official MIRP documentation | [MIRP in Microsoft Engage Center](https://learn.microsoft.com/en-us/services-hub/incident-response/mirp) |
+| Engage Center Roles | [Roles & Access](https://learn.microsoft.com/en-us/services-hub/administration/) |
 | External Resources (tenant management) | [aka.ms/ec-externalresources](https://aka.ms/ec-externalresources) |
 | Microsoft Incident Response (formerly DART) | [Microsoft Incident Response](https://www.microsoft.com/en-us/security/business/microsoft-incident-response) |
-| Incident Readiness guidance | [Incident Readiness with Engage Center](https://learn.microsoft.com/en-us/services-hub/microsoft-engage-center/health/incident-readiness/incident-readiness) |
+| Incident Readiness guidance | [Incident Readiness with Engage Center](https://learn.microsoft.com/en-us/services-hub/incident-response/incident-readiness) |
 | Azure Advisor | [Azure Advisor](https://learn.microsoft.com/en-us/azure/advisor/) |
 
 ---
