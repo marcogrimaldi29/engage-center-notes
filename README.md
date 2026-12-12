@@ -26,11 +26,16 @@ engage-center-notes/
 ├── index.md                          ← Site home page (Just the Docs)
 ├── 00-overview.md                    ← Platform overview, personas, terminology
 ├── 01-navigation-features.md         ← UI walkthrough, sections, tips
-├── 02-support-requests.md            ← Cases: creation, severity, SLAs, escalation
+├── 02-support-requests.md            ← Cases: creation, severity, response targets, escalation
 ├── 03-unified-premier-contracts.md   ← Unified base plan & add-ons vs Premier
 ├── 04-digital-mirp.md                ← Digital MIRP: sections, roles, readiness
 ├── 05-services-hub-comparison.md     ← Services Hub vs Engage Center comparison
-└── 06-cheatsheet.md                  ← Quick reference: URLs, SLAs, tips
+├── 06-cheatsheet.md                  ← Quick reference: URLs, response targets, tips
+├── _config.yml                       ← Site settings (Jekyll, Just the Docs)
+├── _includes/                        ← Footer, page navigation, head scripts
+├── _sass/                            ← Colour palette and custom styles
+├── assets/                           ← Site logo
+└── .github/                          ← Community files, accessibility statement, deploy workflow
 ```
 
 ---
@@ -39,7 +44,7 @@ engage-center-notes/
 
 | # | File | Topics |
 |---|------|--------|
-| 🌐 | [00 — Platform Overview](./00-overview.md) | What Engage Center is, rollout timeline, key personas, terminology |
+| 🌐 | [00 — Platform Overview](./00-overview.md) | What Engage Center is, rollout context, key personas, terminology |
 | 🧭 | [01 — Navigation & Features](./01-navigation-features.md) | Left-nav sections, workspaces, Support Insights, roles, settings, newsletter |
 | 🎫 | [02 — Support Requests](./02-support-requests.md) | Support AI Assistant case creation, severity levels, response targets, escalation |
 | 📄 | [03 — Unified & Premier Contracts](./03-unified-premier-contracts.md) | Unified Enterprise base plan, optional add-ons, Premier comparison, Customer Activity |
@@ -76,9 +81,9 @@ engage-center-notes/
 
 ## ✍️ About the Author
 
-Maintained by **[Marco Grimaldi](https://www.linkedin.com/in/marco-grimaldi29/)** — Cloud Solution Architect.
+Maintained by **[Marco Grimaldi](https://www.linkedin.com/in/marco-grimaldi29/)** — Cloud Solutions Architect.
 
-🏠 Find more notes and content at **[🌐 marcogrimaldi29.com](https://marcogrimaldi29.com)**
+🏠 Find more notes and content at **[marcogrimaldi29.com](https://marcogrimaldi29.com)**
 
 ---
 
@@ -115,6 +120,6 @@ If you found these notes useful for your work, there are a couple of ways to sho
 
 The **[Just the Docs](https://github.com/just-the-docs/just-the-docs)** theme is used for the documentation layout. Licensed under [MIT](https://opensource.org/license/MIT).
 
-Created with the help of AI. Model used: **[Claude Sonnet 4.6](https://www.anthropic.com/news/claude-sonnet-4-6)**. Content reviewed and edited by the author. Always verify against the latest [Microsoft documentation](https://learn.microsoft.com/en-us/).
+Created with the help of AI. Models used: several versions of **[Claude Sonnet](https://www.anthropic.com/claude/sonnet)** and **[Claude Opus](https://www.anthropic.com/claude/opus)**. The content has been reviewed and edited by the author for accuracy and clarity, but may contain errors. Always verify against the latest [Microsoft documentation](https://learn.microsoft.com/en-us/).
 
 > *Not affiliated with or endorsed by Microsoft. Content for reference purposes only.*

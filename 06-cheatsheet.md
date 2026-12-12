@@ -10,7 +10,7 @@ mermaid: false
 # 06 — Quick Reference Cheatsheet
 {: .no_toc }
 
-> 📁 [← Back to Home](/engage-center-notes/)
+[← Back to Home](/engage-center-notes/){: .back-to-home }
 
 *Reference for Cloud Solutions Architects — everything on one page.*
 
