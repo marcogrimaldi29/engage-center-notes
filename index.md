@@ -13,12 +13,12 @@ mermaid: true
 **Companion notes covering the Engage Center portal, Unified & Premier support contracts, Digital MIRP, and a Services Hub comparison**
 {: .fs-5 .fw-300 }
 
-[Get Started →](/engage-center-notes/00-overview){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
-[View on GitHub](https://github.com/marcogrimaldi29/engage-center-notes){: .btn .fs-5 .mb-4 .mb-md-0 target="_blank" }
+[Get Started →](/engage-center-notes/00-overview/){: .btn .home-btn .home-btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
+[View on GitHub](https://github.com/marcogrimaldi29/engage-center-notes){: .btn .home-btn .fs-5 .mb-4 .mb-md-0 target="_blank" }
 
 ---
 
-> Maintained by **[Marco Grimaldi](https://www.linkedin.com/in/marco-grimaldi29/)** — Cloud Solution Architect.
+> Maintained by **[Marco Grimaldi](https://www.linkedin.com/in/marco-grimaldi29/)** — Cloud Solutions Architect.
 > Based on the **[official Microsoft Engage Center documentation](https://learn.microsoft.com/en-us/services-hub/)**.
 > Find more notes and content at **[🏠 marcogrimaldi29.com](https://marcogrimaldi29.com)**.
 > *Not affiliated with or endorsed by Microsoft. Always verify against the latest documentation.*
@@ -67,43 +67,43 @@ flowchart TD
 <div style="border:1px solid #0078d4; border-radius:8px; padding:1rem; background:#0d1b2a;">
 <h3 style="margin-top:0;">🌐 00 — Platform Overview</h3>
 <p>What Engage Center is, the rollout context, key personas, and how it fits within Microsoft's support ecosystem.</p>
-<a href="/engage-center-notes/00-overview/" class="btn btn-outline fs-5">Read →</a>
+<a href="/engage-center-notes/00-overview/" class="btn home-btn fs-5">Read →</a>
 </div>
 
 <div style="border:1px solid #00b4d8; border-radius:8px; padding:1rem; background:#0d1b2a;">
 <h3 style="margin-top:0;">🧭 01 — Navigation & Features</h3>
 <p>Left-nav sections, workspaces, Support Insights, roles, settings, newsletter, and productivity tips.</p>
-<a href="/engage-center-notes/01-navigation-features/" class="btn btn-outline fs-5">Read →</a>
+<a href="/engage-center-notes/01-navigation-features/" class="btn home-btn fs-5">Read →</a>
 </div>
 
 <div style="border:1px solid #48cae4; border-radius:8px; padding:1rem; background:#0d1b2a;">
 <h3 style="margin-top:0;">🎫 02 — Support Requests</h3>
 <p>Creating cases with the Support AI Assistant, managing and escalating them. Severity levels and response targets.</p>
-<a href="/engage-center-notes/02-support-requests/" class="btn btn-outline fs-5">Read →</a>
+<a href="/engage-center-notes/02-support-requests/" class="btn home-btn fs-5">Read →</a>
 </div>
 
 <div style="border:1px solid #0090b0; border-radius:8px; padding:1rem; background:#0d1b2a;">
 <h3 style="margin-top:0;">📄 03 — Unified & Premier Contracts</h3>
 <p>Microsoft Unified (Unified Enterprise Plan) vs legacy Premier. Base plan, optional add-ons (Mission Critical, Value Acceleration, Unified Assured), response targets, and what to look for as a CSA.</p>
-<a href="/engage-center-notes/03-unified-premier-contracts/" class="btn btn-outline fs-5">Read →</a>
+<a href="/engage-center-notes/03-unified-premier-contracts/" class="btn home-btn fs-5">Read →</a>
 </div>
 
 <div style="border:1px solid #005a9e; border-radius:8px; padding:1rem; background:#0d1b2a;">
 <h3 style="margin-top:0;">🛡️ 04 — Digital MIRP</h3>
 <p>Major Incident Response Plan — self-service portal tool in Engage Center for workload inventory, contacts, and IR readiness.</p>
-<a href="/engage-center-notes/04-digital-mirp/" class="btn btn-outline fs-5">Read →</a>
+<a href="/engage-center-notes/04-digital-mirp/" class="btn home-btn fs-5">Read →</a>
 </div>
 
 <div style="border:1px solid #3a86b4; border-radius:8px; padding:1rem; background:#0d1b2a;">
 <h3 style="margin-top:0;">🔄 05 — Services Hub vs Engage Center</h3>
 <p>Side-by-side feature comparison, migration path, what's changed, and what's still in Services Hub.</p>
-<a href="/engage-center-notes/05-services-hub-comparison/" class="btn btn-outline fs-5">Read →</a>
+<a href="/engage-center-notes/05-services-hub-comparison/" class="btn home-btn fs-5">Read →</a>
 </div>
 
 <div style="border:1px solid #90e0ef; border-radius:8px; padding:1rem; background:#0d1b2a;">
 <h3 style="margin-top:0;">⚡ 06 — Quick Reference Cheatsheet</h3>
 <p>Key URLs, severity table, Unified base plan and add-ons at a glance, On-Demand Assessments, escalation paths, and CSA field tips.</p>
-<a href="/engage-center-notes/06-cheatsheet/" class="btn btn-outline fs-5">Read →</a>
+<a href="/engage-center-notes/06-cheatsheet/" class="btn home-btn fs-5">Read →</a>
 </div>
 
 </div>
@@ -169,6 +169,6 @@ This site uses **[Umami](https://umami.is/)** for privacy-friendly analytics.
 
 The **[Just the Docs](https://github.com/just-the-docs/just-the-docs)** theme is used for a clean, documentation-style layout. Licensed under [MIT](https://opensource.org/license/MIT).
 
-Created with the help of AI. Model used: **[Claude Sonnet 4.6](https://www.anthropic.com/news/claude-sonnet-4-6)**. The content has been reviewed and edited by the author for accuracy and clarity, but may contain errors. Always verify against the latest [Microsoft documentation](https://learn.microsoft.com/en-us/).
+Created with the help of AI. Models used: several versions of **[Claude Sonnet](https://www.anthropic.com/claude/sonnet)** and **[Claude Opus](https://www.anthropic.com/claude/opus)**. The content has been reviewed and edited by the author for accuracy and clarity, but may contain errors. Always verify against the latest [Microsoft documentation](https://learn.microsoft.com/en-us/).
 
 > *Not affiliated with or endorsed by Microsoft.*

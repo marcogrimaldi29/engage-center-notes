@@ -10,7 +10,7 @@ mermaid: true
 # 04 — Digital MIRP
 {: .no_toc }
 
-> 📁 [← Back to Home](/engage-center-notes/)
+[← Back to Home](/engage-center-notes/){: .back-to-home }
 
 <details open markdown="block">
   <summary>Table of contents</summary>
